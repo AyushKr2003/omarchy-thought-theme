@@ -1,5 +1,5 @@
-# The panels are a darker navy than the windows (colors.toml): the glass look
-# needs a near-black tint. Otherwise as Omarchy generated it.
+# Written by tools/theme.py from Omarchy's template: change that, not this.
+# The panels are darker than the windows (#050b15), for the glass look.
 # Omarchy shell surfaces. Colors derive from colors.toml; sizes and the
 # typographic scale come from the keys below. Themes can ship
 # themes/<name>/shell.toml to replace this generated file.
@@ -8,9 +8,9 @@
 # Alpha companions (where present) range from 0 (invisible) to 1 (opaque).
 background       = "#050b15"
 background-alpha = 1.0
-text             = "#e4edf8"
+text             = "#d6dce9"
 # Modules calling attention to themselves (recording, voxtype, alerts, updates)
-active           = "#ff8794"
+active           = "#f58e9f"
 # Cross-axis size at font base-size 12. size-horizontal is the height of
 # top/bottom bars; size-vertical is the width of left/right bars. With
 # scale-with-font enabled, these grow/shrink with [font] base-size.
@@ -23,7 +23,7 @@ size-vertical    = 28
 # lock, notifications, popups, and menu-style cards stay aligned with the
 # current Hyprland active-border gradient.
 active-border            = "#b2c8ec"
-active-border-foreground = "#e4edf8"
+active-border-foreground = "#d6dce9"
 
 [controls]
 # Shared state tokens for interactive control chrome (buttons, dropdowns,
@@ -33,32 +33,32 @@ active-border-foreground = "#e4edf8"
 # N, "Y X", "T X B", or "T R B L". Per-side keys like
 # normal-border-width-left override the list. Each *-border accepts either a
 # solid color or a Hyprland-style gradient, e.g. "rgba(...) rgba(...) 45deg".
-normal-color        = "#e4edf8"
+normal-color        = "#d6dce9"
 normal-fill-alpha   = 0.04
-normal-border       = "#e4edf8"
+normal-border       = "#d6dce9"
 normal-border-width = 1
 normal-border-alpha = 0.4
 
 # Hover-cursor: mouse hover and the panel keyboard cursor.
-hover-cursor-color        = "#e4edf8"
+hover-cursor-color        = "#d6dce9"
 hover-cursor-fill-alpha   = 0.08
-hover-cursor-border       = "#e4edf8"
+hover-cursor-border       = "#d6dce9"
 hover-cursor-border-width = 1
 hover-cursor-border-alpha = 0.25
 
 # Focus: Qt activeFocus. Mirror the hover-cursor values by default so
 # mouse hover, keyboard cursor, and tab focus all read as the same state
 # — themes that want focus to stand out override these four lines.
-focus-color        = "#e4edf8"
+focus-color        = "#d6dce9"
 focus-fill-alpha   = 0.08
-focus-border       = "#e4edf8"
+focus-border       = "#d6dce9"
 focus-border-width = 1
 focus-border-alpha = 0.25
 
 # Selected: persistent chosen/current state.
-selected-color        = "#e4edf8"
+selected-color        = "#d6dce9"
 selected-fill-alpha   = 0.18
-selected-border       = "#e4edf8"
+selected-border       = "#d6dce9"
 selected-border-width = 0
 selected-border-alpha = 1.0
 
@@ -128,7 +128,7 @@ base-size = 12
 # individual border-width-top/right/bottom/left keys override the list.
 background       = "#050b15"
 background-alpha = 1.0
-text             = "#e4edf8"
+text             = "#d6dce9"
 border           = "hyprland.active-border"
 border-alpha     = 1.0
 # border-width     = 2
@@ -138,14 +138,14 @@ border-alpha     = 1.0
 # 0.97 mirrors the legacy hard-coded tooltip opacity.
 background       = "#050b15"
 background-alpha = 0.97
-text             = "#e4edf8"
+text             = "#d6dce9"
 border           = "hyprland.active-border-foreground"
 border-alpha     = 1.0
 
 [notifications]
 background       = "#050b15"
 background-alpha = 1.0
-text             = "#e4edf8"
+text             = "#d6dce9"
 # Conventionally matches the Hyprland active-window border. Border accepts
 # either a solid color or the full active-border gradient.
 border           = "hyprland.active-border"
@@ -160,12 +160,12 @@ countdown        = "#b2c8ec"
 # mirror [menu] with the card at 0.95 to preserve the legacy translucency.
 background                = "#050b15"
 background-alpha          = 0.95
-text                      = "#e4edf8"
+text                      = "#d6dce9"
 border                    = "hyprland.active-border-foreground"
 border-alpha              = 1.0
 scrim                     = "#050b15"
 scrim-alpha               = 0.5
-selected-background       = "#e4edf8"
+selected-background       = "#d6dce9"
 selected-background-alpha = 0.08
 selected-text             = "#b2c8ec"
 selected-border           = "hyprland.active-border-foreground"
@@ -177,12 +177,12 @@ selected-border-alpha     = 0.25
 # behind the card. Clipboard and emojis inherit these tokens.
 background                = "#050b15"
 background-alpha          = 1.0
-text                      = "#e4edf8"
+text                      = "#d6dce9"
 border                    = "hyprland.active-border-foreground"
 border-alpha              = 1.0
 scrim                     = "#050b15"
 scrim-alpha               = 0.5
-selected-background       = "#e4edf8"
+selected-background       = "#d6dce9"
 selected-background-alpha = 0.08
 selected-text             = "#b2c8ec"
 selected-border           = "hyprland.active-border-foreground"
@@ -196,10 +196,10 @@ selected-border-alpha     = 0.25
 # border-error (the two states are mutually exclusive in time).
 background       = "#050b15"
 background-alpha = 1.0
-text             = "#e4edf8"
-text-error       = "#ff8794"
+text             = "#d6dce9"
+text-error       = "#f58e9f"
 border           = "hyprland.active-border"
-border-error     = "#ff8794"
+border-error     = "#f58e9f"
 border-alpha     = 1.0
 scrim            = "#050b15"
 scrim-alpha      = 0.5
@@ -214,12 +214,12 @@ accent           = "#b2c8ec"
 # exclusive in time).
 background       = "#050b15"
 background-alpha = 0.8
-text             = "#e4edf8"
-placeholder      = "#9eabbd"
-text-error       = "#ff8794"
+text             = "#d6dce9"
+placeholder      = "#959dac"
+text-error       = "#f58e9f"
 border           = "hyprland.active-border"
 border-active    = "hyprland.active-border"
-border-error     = "#ff8794"
+border-error     = "#f58e9f"
 border-alpha     = 1.0
 # selection is the text-selection tint inside the input field.
 selection        = "#b2c8ec"
@@ -230,8 +230,8 @@ selection-alpha  = 0.45
 # surface or backdrop wash. Per-slice dim overlays and text outlines
 # track the foundational background color directly.
 # unselected-border-alpha softens carousel slices that aren't selected.
-text                    = "#e4edf8"
+text                    = "#d6dce9"
 selected-border         = "#b2c8ec"
 selected-border-alpha   = 1.0
-unselected-border       = "#e4edf8"
+unselected-border       = "#d6dce9"
 unselected-border-alpha = 0.28
